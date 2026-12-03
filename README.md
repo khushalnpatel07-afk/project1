@@ -1,2 +1,2 @@
 # project1
-this is my fist repository
+this is my fist repositor.khushal patel
